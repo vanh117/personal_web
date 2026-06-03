@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Projects — Ngo Viet Anh</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="container nav-inner">
+    <div class="nav-brand">
+      <span class="dot"></span>
+      <span class="prompt">vanh@ntu</span>
+      <span>:</span>
+      <span class="path">~/projects</span>
+      <span class="muted">$</span>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">← ./home</a>
+      <a href="#projects">./projects</a>
+      <a href="#process">./process</a>
+      <a href="#stack">./stack</a>
+      <a href="index.html#contact" class="nav-cta">→ contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ PAGE INTRO ============ -->
+<section class="hero" style="padding: 80px 0 40px;">
+  <div class="container">
+    <div class="hero-tag">
+      <span class="live"></span>
+      <span>4 projects · 2024 → 2026</span>
+    </div>
+    <h1 class="hero-title" style="font-size: clamp(48px, 6vw, 88px);">
+      Things I've<br/>
+      shipped<span class="slash">.</span>
+    </h1>
+    <p class="hero-sub" style="margin-top:24px;">
+      The work that taught me how to wrangle data — from cleaning 8,000 pill images on a hackathon clock, to leading a survey-segmentation project at NUS Datathon 2026.
+    </p>
+    <div class="hero-meta">
+      <span><span class="dim">window =</span> <b>last 24 months</b></span>
+      <span><span class="dim">domain =</span> <b>computer vision · data eng · ml</b></span>
+      <span><span class="dim">team_sizes =</span> <b>3 – 5</b></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ #01 PROJECTS ============ -->
+<section class="section" id="projects" style="border-top: none;">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-tag"><span class="hash">#</span>01 · selected_projects</div>
+        <h2 class="section-title">Things I built, broken down by the numbers.</h2>
+      </div>
+      <div class="section-meta">4 records · sorted by recency</div>
+    </div>
+
+    <div class="projects">
+
+      <!-- Datathon -->
+      <article class="project">
+        <div>
+          <div class="project-id">project_id: <span class="num">004</span></div>
+          <div class="project-date">2026 · NUS</div>
+          <div class="project-status">
+            <span class="dot"></span><span>hackathon · team lead</span>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>NUS SDS Datathon 2026</h3>
+          <div class="subtitle">unsupervised segmentation of survey respondents</div>
+          <p class="desc">
+            Leading a team of 4 to uncover respondent segments by <b>constructing cosine-based similarity representations</b> of survey answers. Applied unsupervised clustering to group respondents into shared perception and motivation profiles, enabling <b>targeted insights for survey redesign and employer branding</b>.
+          </p>
+          <div class="project-stack">
+            <span class="chip">scikit-learn</span>
+            <span class="chip">cosine similarity</span>
+            <span class="chip">clustering</span>
+            <span class="chip">Pandas</span>
+            <span class="chip">Tableau</span>
+          </div>
+        </div>
+        <div class="project-metrics">
+          <div class="metric">
+            <div class="label">role</div>
+            <div class="val">team lead</div>
+          </div>
+          <div class="metric">
+            <div class="label">team</div>
+            <div class="val">5 members</div>
+          </div>
+          <div class="metric">
+            <div class="label">methods</div>
+            <div class="val">unsupervised</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Lectify -->
+      <article class="project">
+        <div>
+          <div class="project-id">project_id: <span class="num">003</span></div>
+          <div class="project-date">2025 · year one of uni</div>
+          <div class="project-status">
+            <span class="dot"></span><span>shipped · live</span>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>Lectify</h3>
+          <div class="subtitle">lectify.org · turn lectures into structured study notes</div>
+          <p class="desc">
+            Co-built a learning tool that <b>transforms recorded lectures into searchable, summarised notes</b>. Designed and shipped with friends in year one of NTU. My focus: data ingestion + transcript pipeline.
+          </p>
+          <div class="project-stack">
+            <span class="chip">React</span>
+            <span class="chip">Vite</span>
+            <span class="chip">Firebase</span>
+            <span class="chip">Python</span>
+            <span class="chip">LLM API</span>
+          </div>
+        </div>
+        <div class="project-metrics">
+          <div class="metric">
+            <div class="label">role</div>
+            <div class="val">co-founder</div>
+          </div>
+          <div class="metric">
+            <div class="label">status</div>
+            <div class="val">live <span class="delta">● lectify.org</span></div>
+          </div>
+          <div class="metric">
+            <div class="label">team</div>
+            <div class="val">3 builders</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- IOAI International -->
+      <article class="project">
+        <div>
+          <div class="project-id">project_id: <span class="num">002</span></div>
+          <div class="project-date">2024 · Bulgaria</div>
+          <div class="project-status done">
+            <span class="dot"></span><span>completed · bronze</span>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>IOAI 2024 — International stage</h3>
+          <div class="subtitle">stable diffusion 3 · class-level synthesis</div>
+          <p class="desc">
+            At the first International Olympiad of AI, my team improved <b>Stable Diffusion 3 class-level generation accuracy from 22% → 88%</b>. We curated and augmented training datasets, retrained the model on weak classes, and validated with custom test inputs. Used <b>YOLO filtering to find gaps</b> and iterate.
+          </p>
+          <div class="project-stack">
+            <span class="chip">Stable Diffusion 3</span>
+            <span class="chip">YOLO</span>
+            <span class="chip">PyTorch</span>
+            <span class="chip">data augmentation</span>
+          </div>
+        </div>
+        <div class="project-metrics">
+          <div class="metric">
+            <div class="label">accuracy</div>
+            <div class="val">22% → 88% <span class="delta">+66 pp</span></div>
+          </div>
+          <div class="metric">
+            <div class="label">result</div>
+            <div class="val">🥉 bronze medal</div>
+          </div>
+          <div class="metric">
+            <div class="label">team</div>
+            <div class="val">4 · Vietnam</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- IOAI Vietnam -->
+      <article class="project">
+        <div>
+          <div class="project-id">project_id: <span class="num">001</span></div>
+          <div class="project-date">2024 · Vietnam</div>
+          <div class="project-status done">
+            <span class="dot"></span><span>completed · 1st place</span>
+          </div>
+        </div>
+        <div class="project-body">
+          <h3>IOAI 2024 — Vietnam selection</h3>
+          <div class="subtitle">pill recognition · YOLOv8 + ensemble soft voting</div>
+          <p class="desc">
+            Built a pill-recognition system that took accuracy from <b>20% → 89%</b>. Applied YOLOv8 detection with <b>stratified k-fold cross-validation</b> and ensemble soft voting. Cleaned 8,000 noisy pill images — removed blur, cropped bounding boxes, balanced underrepresented classes.
+          </p>
+          <div class="project-stack">
+            <span class="chip">YOLOv8</span>
+            <span class="chip">k-fold CV</span>
+            <span class="chip">soft voting</span>
+            <span class="chip">OpenCV</span>
+            <span class="chip">Python</span>
+          </div>
+        </div>
+        <div class="project-metrics">
+          <div class="metric">
+            <div class="label">accuracy</div>
+            <div class="val">20% → 89% <span class="delta">+69 pp</span></div>
+          </div>
+          <div class="metric">
+            <div class="label">dataset</div>
+            <div class="val">8,000 images</div>
+          </div>
+          <div class="metric">
+            <div class="label">result</div>
+            <div class="val">🥇 1st place</div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ #02 PIPELINE ============ -->
+<section class="section" id="process">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-tag"><span class="hash">#</span>02 · how_i_work</div>
+        <h2 class="section-title">A small DAG for how I approach a new problem.</h2>
+      </div>
+      <div class="section-meta">5 stages · ~1 commit / day</div>
+    </div>
+
+    <div class="pipeline">
+      <div class="pipe-grid">
+        <div class="pipe-connector"></div>
+        <div class="pipe-node">
+          <div class="pipe-icon">⎕</div>
+          <div class="pipe-label">scope</div>
+          <div class="pipe-sub">what's the question?</div>
+        </div>
+        <div class="pipe-node">
+          <div class="pipe-icon">∇</div>
+          <div class="pipe-label">ingest</div>
+          <div class="pipe-sub">clean &amp; normalise</div>
+        </div>
+        <div class="pipe-node">
+          <div class="pipe-icon">⌘</div>
+          <div class="pipe-label">model</div>
+          <div class="pipe-sub">train · validate · iterate</div>
+        </div>
+        <div class="pipe-node">
+          <div class="pipe-icon">∑</div>
+          <div class="pipe-label">measure</div>
+          <div class="pipe-sub">accuracy · drift</div>
+        </div>
+        <div class="pipe-node">
+          <div class="pipe-icon">→</div>
+          <div class="pipe-label">ship</div>
+          <div class="pipe-sub">dashboard or API</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ #03 SKILLS / STACK ============ -->
+<section class="section" id="stack">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-tag"><span class="hash">#</span>03 · stack</div>
+        <h2 class="section-title">What I reach for, by frequency.</h2>
+      </div>
+      <div class="section-meta">levels: ▮▮▮▮▮ = daily · ▮▮▯▯▯ = occasional</div>
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-block">
+        <h4>// languages</h4>
+        <div class="skill-row"><span class="name">Python</span><div class="bar"><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span></div><span class="lvl">5 / 5</span></div>
+        <div class="skill-row"><span class="name">SQL</span><div class="bar"><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span><span class="cell"></span></div><span class="lvl">4 / 5</span></div>
+        <div class="skill-row"><span class="name">JavaScript</span><div class="bar"><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span><span class="cell"></span><span class="cell"></span></div><span class="lvl">3 / 5</span></div>
+        <div class="skill-row"><span class="name">HTML / CSS</span><div class="bar"><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span><span class="cell"></span></div><span class="lvl">4 / 5</span></div>
+      </div>
+
+      <div class="skill-block">
+        <h4>// data &amp; ml</h4>
+        <div class="skill-row"><span class="name">Pandas</span><div class="bar"><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span></div><span class="lvl">5 / 5</span></div>
+        <div class="skill-row"><span class="name">PyTorch / YOLO</span><div class="bar"><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span><span class="cell"></span></div><span class="lvl">4 / 5</span></div>
+        <div class="skill-row"><span class="name">Matplotlib</span><div class="bar"><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span><span class="cell"></span></div><span class="lvl">4 / 5</span></div>
+        <div class="skill-row"><span class="name">scikit-learn</span><div class="bar"><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span><span class="cell"></span><span class="cell"></span></div><span class="lvl">3 / 5</span></div>
+      </div>
+
+      <div class="skill-block">
+        <h4>// bi &amp; viz</h4>
+        <div class="skill-row"><span class="name">Tableau</span><div class="bar"><span class="cell warm"></span><span class="cell warm"></span><span class="cell warm"></span><span class="cell warm"></span><span class="cell"></span></div><span class="lvl">4 / 5</span></div>
+        <div class="skill-row"><span class="name">Power BI</span><div class="bar"><span class="cell warm"></span><span class="cell warm"></span><span class="cell warm"></span><span class="cell"></span><span class="cell"></span></div><span class="lvl">3 / 5</span></div>
+        <div class="skill-row"><span class="name">BeautifulSoup</span><div class="bar"><span class="cell warm"></span><span class="cell warm"></span><span class="cell warm"></span><span class="cell warm"></span><span class="cell"></span></div><span class="lvl">4 / 5</span></div>
+        <div class="skill-row"><span class="name">Selenium</span><div class="bar"><span class="cell warm"></span><span class="cell warm"></span><span class="cell warm"></span><span class="cell"></span><span class="cell"></span></div><span class="lvl">3 / 5</span></div>
+      </div>
+
+      <div class="skill-block">
+        <h4>// frameworks &amp; tools</h4>
+        <div class="skill-row"><span class="name">Vite</span><div class="bar"><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span><span class="cell"></span></div><span class="lvl">4 / 5</span></div>
+        <div class="skill-row"><span class="name">React</span><div class="bar"><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span><span class="cell"></span><span class="cell"></span></div><span class="lvl">3 / 5</span></div>
+        <div class="skill-row"><span class="name">Firebase</span><div class="bar"><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span><span class="cell"></span><span class="cell"></span></div><span class="lvl">3 / 5</span></div>
+        <div class="skill-row"><span class="name">Git / GitHub</span><div class="bar"><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span><span class="cell on"></span><span class="cell"></span></div><span class="lvl">4 / 5</span></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ #04 NOW / PROCESS MONITOR ============ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-tag"><span class="hash">#</span>04 · now</div>
+        <h2 class="section-title">What's running right now.</h2>
+      </div>
+      <div class="section-meta">uptime · since Aug 2025<br/>5 active jobs</div>
+    </div>
+
+    <div class="procmon">
+      <div class="console-bar">
+        <div class="lights"><span class="light r"></span><span class="light y"></span><span class="light g"></span></div>
+        <span class="label">— top — vanh@ntu — 5 jobs: 4 running, 1 queued</span>
+      </div>
+
+      <div class="proc-summary">
+        <span><span class="dim">load avg</span> <b>0.71, 0.68, 0.55</b></span>
+        <span><span class="dim">focus</span> <b class="accent">data engineering</b></span>
+        <span><span class="dim">tasks</span> <b>4 running</b> · 1 queued</span>
+        <span><span class="dim">tz</span> <b>GMT+8</b></span>
+      </div>
+
+      <div class="proc-table">
+        <div class="proc-row proc-head">
+          <span>pid</span>
+          <span>stat</span>
+          <span>process</span>
+          <span>since</span>
+          <span class="ld">load</span>
+        </div>
+
+        <div class="proc-row">
+          <span class="pid">0421</span>
+          <span class="stat run">RUN</span>
+          <span class="cmd"><b>data-engineering-internship</b><span class="cmd-sub">building &amp; maintaining data pipelines</span></span>
+          <span class="since">2026</span>
+          <span class="ld"><span class="loadbar"><i style="width:82%"></i></span></span>
+        </div>
+
+        <div class="proc-row">
+          <span class="pid">0788</span>
+          <span class="stat run">RUN</span>
+          <span class="cmd"><b>nus-sds-datathon-2026</b><span class="cmd-sub">leading survey segmentation · team of 5</span></span>
+          <span class="since">2026</span>
+          <span class="ld"><span class="loadbar"><i style="width:64%"></i></span></span>
+        </div>
+
+        <div class="proc-row">
+          <span class="pid">0233</span>
+          <span class="stat run">RUN</span>
+          <span class="cmd"><b>ntu-dsai-coursework</b><span class="cmd-sub">year 1 · Honour College track</span></span>
+          <span class="since">Aug '25</span>
+          <span class="ld"><span class="loadbar"><i style="width:70%"></i></span></span>
+        </div>
+
+        <div class="proc-row">
+          <span class="pid">0150</span>
+          <span class="stat run">RUN</span>
+          <span class="cmd"><b>fastforward-publicity</b><span class="cmd-sub">posters, recaps &amp; comms for the boardgame club</span></span>
+          <span class="since">2025</span>
+          <span class="ld"><span class="loadbar"><i style="width:38%"></i></span></span>
+        </div>
+
+        <div class="proc-row">
+          <span class="pid">1002</span>
+          <span class="stat queue">QUEUE</span>
+          <span class="cmd"><b>summer-2026-internship</b><span class="cmd-sub">open to data eng / ML roles · accepting now</span></span>
+          <span class="since">—</span>
+          <span class="ld"><span class="loadbar pending"><i style="width:12%"></i></span></span>
+        </div>
+      </div>
+
+      <div class="proc-foot">
+        <span class="dim">$ </span><span>watch -n1 'cat ./focus'</span><span class="cursor"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="section">
+  <div class="container">
+    <div class="contact">
+      <div>
+        <div class="section-tag"><span class="hash">#</span>fin · cta</div>
+        <h2>Got a dataset that needs a wrangler?</h2>
+        <p>I'm taking on data engineering / ML internships and short-term collaborations for summer 2026.</p>
+      </div>
+      <div class="links">
+        <a href="index.html#contact">
+          <span><span class="kind">/home · contact</span><br/>get in touch</span>
+          <span class="arrow">↗</span>
+        </a>
+        <a href="https://github.com/vanh117" target="_blank" rel="noopener">
+          <span><span class="kind">github</span><br/>github.com/vanh117</span>
+          <span class="arrow">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>// Designed &amp; built by Ngo Viet Anh — Singapore, 2026</div>
+    <div><a href="index.html" style="color:var(--accent);">← back to home</a></div>
+  </div>
+</footer>
+
+<!-- React + Babel for the Tweaks panel only -->
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+<script type="text/babel" src="tweaks-panel.jsx"></script>
+<script type="text/babel" src="tweaks-init.jsx"></script>
+
+</body>
+</html>
